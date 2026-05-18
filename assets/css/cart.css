@@ -1,0 +1,434 @@
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+
+/* ================= TOP HEADER ================= */
+
+.top-header {
+    padding: 15px 8%;
+    border-bottom: 1px solid #ececec;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 14px;
+    color: #777;
+}
+
+.social-icons i {
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.language-section {
+    display: flex;
+    gap: 20px;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    padding: 25px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 52px;
+    font-weight: 800;
+    color: #000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #ff8ea1;
+}
+
+/* ================= HERO ================= */
+
+.cart-hero {
+    min-height: 65vh;
+    padding: 80px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+
+    background: #fff8f8;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-tag {
+    color: #ff8ea1;
+    letter-spacing: 2px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    line-height: 85px;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #666;
+    line-height: 32px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 25px;
+    object-fit: cover;
+}
+
+/* ================= CART SECTION ================= */
+
+.cart-section {
+    padding: 100px 8%;
+
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.cart-left {
+    flex: 2;
+}
+
+.cart-right {
+    flex: 1;
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 40px;
+}
+
+.section-title span {
+    color: #777;
+}
+
+/* ================= CART ITEM ================= */
+
+.cart-item {
+    display: flex;
+    gap: 25px;
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    border-radius: 20px;
+
+    background: white;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.cart-item img {
+    width: 150px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-details h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.item-details p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #ff8ea1;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* ================= QUANTITY ================= */
+
+.quantity-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 18px;
+}
+
+.quantity-btn {
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #ff8ea1;
+    color: white;
+
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.quantity-number {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* ================= REMOVE ================= */
+
+.remove-btn {
+    margin-top: 20px;
+
+    background: transparent;
+    border: none;
+
+    color: #ff6f8a;
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+/* ================= SUMMARY ================= */
+
+.cart-right h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.summary-box {
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 22px;
+
+    color: #666;
+}
+
+.summary-row.total {
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+
+    font-size: 22px;
+    font-weight: 700;
+
+    color: #222;
+}
+
+.summary-box button {
+    width: 100%;
+    padding: 18px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #ff8ea1;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    margin-top: 25px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.summary-box button:hover {
+    background: #ff6f8a;
+}
+
+/* ================= EMPTY CART ================= */
+
+.empty-cart {
+    text-align: center;
+    display: none;
+}
+
+.empty-cart img {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+.empty-cart h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.empty-cart p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.empty-cart a {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    border-radius: 10px;
+
+    background: #ff8ea1;
+    color: white;
+
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ================= POPUP ================= */
+
+.popup {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.5);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+}
+
+.popup.active {
+    display: flex;
+}
+
+.popup-content {
+    width: 400px;
+
+    background: white;
+    padding: 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+}
+
+.popup-content i {
+    font-size: 60px;
+    color: #ff8ea1;
+    margin-bottom: 20px;
+}
+
+.popup-content h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.popup-content p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.popup-content button {
+    padding: 14px 30px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #ff8ea1;
+    color: white;
+
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 992px) {
+
+    .cart-section,
+    .cart-hero {
+        flex-direction: column;
+    }
+
+    .hero-content h1 {
+        font-size: 50px;
+        line-height: 65px;
+    }
+
+}
+
+@media(max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+    }
+
+    .hero-content h1,
+    .cart-right h2,
+    .section-title h2 {
+        font-size: 36px;
+        line-height: 48px;
+    }
+
+    .popup-content {
+        width: 90%;
+    }
+
+}

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Mart | Hot Offers</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/hotoffers.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP HEADER ================= -->
+
+    <header class="top-header">
+
+        <div class="social-icons">
+
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+
+        </div>
+
+        <div class="shipping-text">
+            FREE SHIPPING THIS WEEK ORDER OVER - $55
+        </div>
+
+        <div class="language-section">
+
+            <span>USD $</span>
+            <span>ENGLISH</span>
+
+        </div>
+
+    </header>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            The Mart
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="categories.html">CATEGORIES</a></li>
+            <li><a href="mens.html">MEN'S</a></li>
+            <li><a href="womens.html">WOMEN'S</a></li>
+            <li><a href="perfume.html">PERFUME</a></li>
+            <li><a href="jewellery.html">JEWELLERY</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="hotoffers.html" class="active">HOT OFFERS</a></li>
+            <li><a href="login.html">LOGIN</a></li>
+            <li><a href="cart.html">CART</a></li>
+            <li><a href="wishlist.html">WISHLIST</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="aboutus.html">ABOUT US</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="offers-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                EXCLUSIVE DEALS
+            </span>
+
+            <h1>
+                Fashion Offers
+                You Can’t Miss
+            </h1>
+
+            <p>
+                Discover limited-time discounts, premium collections,
+                luxury fashion sales, and trending seasonal offers
+                designed specially for modern fashion lovers.
+            </p>
+
+            <button id="shopNowBtn">
+                Shop Hot Deals
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img id="heroImage" src="" alt="Hot Offers">
+
+        </div>
+
+    </section>
+
+    <!-- ================= COUNTDOWN SECTION ================= -->
+
+    <section class="countdown-section">
+
+        <div class="countdown-content">
+
+            <span>FLASH SALE</span>
+
+            <h2>
+                Mega Fashion Sale
+                Ends Soon
+            </h2>
+
+            <p>
+                Hurry up! Premium collections are available
+                at exclusive discounts for a limited time only.
+            </p>
+
+        </div>
+
+        <div class="countdown-timer">
+
+            <div class="time-box">
+
+                <h3 id="days">
+                    00
+                </h3>
+
+                <p>Days</p>
+
+            </div>
+
+            <div class="time-box">
+
+                <h3 id="hours">
+                    00
+                </h3>
+
+                <p>Hours</p>
+
+            </div>
+
+            <div class="time-box">
+
+                <h3 id="minutes">
+                    00
+                </h3>
+
+                <p>Minutes</p>
+
+            </div>
+
+            <div class="time-box">
+
+                <h3 id="seconds">
+                    00
+                </h3>
+
+                <p>Seconds</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= OFFERS SECTION ================= -->
+
+    <section class="offers-section">
+
+        <div class="section-title">
+
+            <span>
+                HOT COLLECTIONS
+            </span>
+
+            <h2>
+                Trending Deals
+            </h2>
+
+        </div>
+
+        <div class="offers-container" id="offersContainer">
+
+            <!-- Dynamic Products -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= SPECIAL BANNER ================= -->
+
+    <section class="special-banner">
+
+        <div class="banner-image">
+
+            <img id="bannerImage" src="" alt="Special Offer">
+
+        </div>
+
+        <div class="banner-content">
+
+            <span>
+                PREMIUM COLLECTION
+            </span>
+
+            <h2>
+                Flat 50% OFF
+                On Luxury Fashion
+            </h2>
+
+            <p>
+                Elevate your style with premium designer collections,
+                elegant accessories, and timeless fashion pieces crafted
+                for modern lifestyles.
+            </p>
+
+            <button>
+                Explore Collection
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <h2>
+            Get Exclusive Fashion Offers
+        </h2>
+
+        <p>
+            Subscribe now and receive early access to premium
+            collections, flash sales, and exclusive member discounts.
+        </p>
+
+        <div class="newsletter-box">
+
+            <input type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email address">
+
+            <button id="subscribeBtn">
+                Subscribe
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= POPUP ================= -->
+
+    <div class="popup" id="popup">
+
+        <div class="popup-content">
+
+            <i class="fas fa-circle-check"></i>
+
+            <h3 id="popupTitle">
+                Success
+            </h3>
+
+            <p id="popupMessage">
+                Operation completed.
+            </p>
+
+            <button id="closePopup">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>The Mart</h2>
+
+        <p>
+            Premium Fashion Experience For Modern Lifestyle.
+        </p>
+
+        <div class="footer-icons">
+
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-linkedin-in"></i>
+
+        </div>
+
+        <small>
+            © 2026 The Mart. All Rights Reserved.
+        </small>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="assets/js/hotoffers.js"></script>
+
+</body>
+
+</html>

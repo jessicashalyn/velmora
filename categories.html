@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mart - Categories</title>
+  <link rel="stylesheet" href="assets/css/categories.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">The Mart</h1>
+    <input type="text" id="searchBar" placeholder="Enter your product name...">
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="categories.html" class="active">Categories</a></li>
+        <li><a href="mens.html">Men’s</a></li>
+        <li><a href="womens.html">Women’s</a></li>
+        <li><a href="perfume.html">Perfume</a></li>
+        <li><a href="jewellery.html">Jewellery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="hotoffers.html">Hot Offers</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="filters">
+    <h2>Filter by Category</h2>
+    <select id="categoryFilter">
+      <option value="all">All</option>
+      <option value="electronics">Electronics</option>
+      <option value="mens">Men’s</option>
+      <option value="womens">Women’s</option>
+        <option value="perfume">Perfume</option>
+        <option value="jewellery">Jewellery</option>
+        <option value="blog">Blog</option>
+        <option value="hot-offers">Hot Offers</option>
+    </select>
+  </section>
+
+  <section class="products" id="productList">
+    <!-- Products will be dynamically injected here -->
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 The Mart. All Rights Reserved.</p>
+  </footer>
+
+  <script src="assets/js/categories.js"></script>
+</body>
+</html>

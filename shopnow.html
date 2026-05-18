@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Mart | Secure Checkout</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/shopnow.css">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP HEADER ================= -->
+
+    <header class="top-header">
+
+        <div class="social-icons">
+
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+
+        </div>
+
+        <div class="shipping-text">
+            🎀 SECURE PAYMENT • PREMIUM FASHION EXPERIENCE
+        </div>
+
+        <div class="language-section">
+
+            <span>USD $</span>
+            <span>ENGLISH</span>
+
+        </div>
+
+    </header>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            The Mart
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="categories.html">CATEGORIES</a></li>
+            <li><a href="mens.html">MEN'S</a></li>
+            <li><a href="womens.html">WOMEN'S</a></li>
+            <li><a href="beauty.html">BEAUTY</a></li>
+            <li><a href="jewellery.html">JEWELLERY</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="hotoffers.html">HOT OFFERS</a></li>
+            <li><a href="cart.html">CART</a></li>
+            <li><a href="wishlist.html">WISHLIST</a></li>
+
+            <li>
+                <a href="shopnow.html" class="active">
+                    SHOP NOW
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="checkout-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                PREMIUM CHECKOUT
+            </span>
+
+            <h1>
+                Complete Your
+                Fashion Purchase
+            </h1>
+
+            <p>
+                Experience luxury shopping with secure checkout,
+                instant payment processing, stylish collections,
+                and premium customer support.
+            </p>
+
+            <button class="hero-btn">
+                Explore Premium Fashion
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img id="heroImage" src="" alt="Fashion Checkout">
+
+        </div>
+
+    </section>
+
+    <!-- ================= CHECKOUT ================= -->
+
+    <section class="checkout-section">
+
+        <!-- LEFT SIDE -->
+
+        <div class="checkout-left">
+
+            <div class="section-title">
+
+                <span>
+                    ORDER DETAILS
+                </span>
+
+                <h2>
+                    Selected Product
+                </h2>
+
+            </div>
+
+            <!-- PRODUCT CARD -->
+
+            <div class="product-card">
+
+                <img id="productImage" src="" alt="Product">
+
+                <div class="product-content">
+
+                    <h3 id="productName">
+                        Premium Product
+                    </h3>
+
+                    <p id="productDescription">
+                        Elegant premium collection crafted for
+                        modern fashion lifestyle.
+                    </p>
+
+                    <div class="price-box">
+
+                        <span class="price-label">
+                            Total Amount
+                        </span>
+
+                        <h2 id="productPrice">
+                            $0
+                        </h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="checkout-right">
+
+            <div class="payment-card">
+
+                <span>
+                    PAYMENT METHOD
+                </span>
+
+                <h2>
+                    Secure Razorpay Payment
+                </h2>
+
+                <!-- PAYMENT SUMMARY -->
+
+                <div class="payment-info">
+
+                    <div class="info-row">
+
+                        <p>Product Amount</p>
+
+                        <h4 id="summaryAmount">
+                            $0
+                        </h4>
+
+                    </div>
+
+                    <div class="info-row">
+
+                        <p>Shipping</p>
+
+                        <h4>
+                            FREE
+                        </h4>
+
+                    </div>
+
+                    <div class="info-row">
+
+                        <p>Tax</p>
+
+                        <h4>
+                            $0
+                        </h4>
+
+                    </div>
+
+                    <div class="info-row total-row">
+
+                        <p>Total Payment</p>
+
+                        <h3 id="totalPayment">
+                            $0
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <!-- PAY BUTTON -->
+
+                <button id="payNowBtn">
+
+                    <i class="fas fa-lock"></i>
+
+                    Proceed To Payment
+
+                </button>
+
+                <!-- SECURITY -->
+
+                <div class="secure-box">
+
+                    <i class="fas fa-shield-heart"></i>
+
+                    <p>
+                        100% Secure Payment Experience With Razorpay.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= POPUP ================= -->
+
+    <div class="popup" id="popup">
+
+        <div class="popup-content">
+
+            <i class="fas fa-circle-check"></i>
+
+            <h3 id="popupTitle">
+                Success
+            </h3>
+
+            <p id="popupMessage">
+                Operation completed successfully.
+            </p>
+
+            <button id="closePopup">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= JS ================= -->
+
+    <script src="assets/js/shopnow.js"></script>
+
+</body>
+
+</html>

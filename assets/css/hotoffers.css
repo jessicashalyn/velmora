@@ -1,0 +1,563 @@
+/* ================= GLOBAL ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff;
+    color:#333;
+}
+
+/* ================= TOP HEADER ================= */
+
+.top-header{
+    padding:15px 8%;
+    border-bottom:1px solid #ececec;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    font-size:14px;
+    color:#777;
+}
+
+.social-icons i{
+    margin-right:15px;
+    cursor:pointer;
+}
+
+.language-section{
+    display:flex;
+    gap:20px;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    padding:25px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:52px;
+    font-weight:800;
+}
+
+.nav-links{
+    display:flex;
+    gap:22px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-size:14px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:#ff8ea1;
+}
+
+/* ================= HERO ================= */
+
+.offers-hero{
+    min-height:90vh;
+    padding:80px 8%;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+
+    background:#fff8f8;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-tag{
+    color:#ff8ea1;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.hero-content h1{
+    font-size:72px;
+    line-height:85px;
+    margin:25px 0;
+}
+
+.hero-content p{
+    color:#666;
+    font-size:18px;
+    line-height:32px;
+    margin-bottom:35px;
+}
+
+.hero-content button{
+    padding:16px 35px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#ff8ea1;
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:25px;
+}
+
+/* ================= COUNTDOWN ================= */
+
+.countdown-section{
+    padding:80px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+}
+
+.countdown-content span{
+    color:#ff8ea1;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.countdown-content h2{
+    font-size:52px;
+    margin:20px 0;
+}
+
+.countdown-content p{
+    color:#666;
+    line-height:30px;
+}
+
+.countdown-timer{
+    display:flex;
+    gap:25px;
+}
+
+.time-box{
+    width:120px;
+    height:120px;
+
+    background:#fff8f8;
+    border-radius:20px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.time-box h3{
+    font-size:38px;
+    color:#ff8ea1;
+}
+
+.time-box p{
+    color:#666;
+}
+
+/* ================= OFFERS ================= */
+
+.offers-section{
+    padding:100px 8%;
+    background:#fafafa;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title span{
+    color:#ff8ea1;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.section-title h2{
+    font-size:52px;
+    margin-top:20px;
+}
+
+.offers-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+}
+
+/* ================= OFFER CARD ================= */
+
+.offer-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+
+    transition:0.3s;
+}
+
+.offer-card:hover{
+    transform:translateY(-10px);
+}
+
+.offer-image{
+    position:relative;
+}
+
+.offer-image img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.discount-tag{
+    position:absolute;
+    top:20px;
+    left:20px;
+
+    background:#ff8ea1;
+    color:white;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    font-size:14px;
+    font-weight:600;
+}
+
+.offer-content{
+    padding:30px;
+}
+
+.offer-content h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.offer-content p{
+    color:#666;
+    line-height:28px;
+    margin-bottom:20px;
+}
+
+.price-box{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    margin-bottom:25px;
+}
+
+.old-price{
+    color:#999;
+    text-decoration:line-through;
+}
+
+.new-price{
+    color:#ff8ea1;
+    font-size:28px;
+    font-weight:700;
+}
+
+.offer-content button{
+    width:100%;
+    padding:16px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#ff8ea1;
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+/* ================= SPECIAL BANNER ================= */
+
+.special-banner{
+    padding:100px 8%;
+
+    display:flex;
+    align-items:center;
+    gap:60px;
+}
+
+.banner-image{
+    flex:1;
+}
+
+.banner-image img{
+    width:100%;
+    border-radius:25px;
+}
+
+.banner-content{
+    flex:1;
+}
+
+.banner-content span{
+    color:#ff8ea1;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.banner-content h2{
+    font-size:58px;
+    line-height:70px;
+    margin:25px 0;
+}
+
+.banner-content p{
+    color:#666;
+    line-height:32px;
+    margin-bottom:35px;
+}
+
+.banner-content button{
+    padding:16px 35px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#ff8ea1;
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+/* ================= NEWSLETTER ================= */
+
+.newsletter{
+    padding:100px 8%;
+    text-align:center;
+    background:#fff8f8;
+}
+
+.newsletter h2{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.newsletter p{
+    color:#666;
+    margin-bottom:40px;
+}
+
+.newsletter-box{
+    max-width:700px;
+    margin:auto;
+
+    display:flex;
+    gap:20px;
+}
+
+.newsletter-box input{
+    flex:1;
+    padding:18px;
+
+    border-radius:10px;
+    border:1px solid #ddd;
+
+    outline:none;
+
+    font-size:16px;
+}
+
+.newsletter-box button{
+    padding:18px 35px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#ff8ea1;
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+/* ================= POPUP ================= */
+
+.popup{
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,0.5);
+
+    display:none;
+    justify-content:center;
+    align-items:center;
+
+    z-index:999;
+}
+
+.popup.active{
+    display:flex;
+}
+
+.popup-content{
+    width:400px;
+
+    background:white;
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+}
+
+.popup-content i{
+    font-size:60px;
+    color:#ff8ea1;
+    margin-bottom:20px;
+}
+
+.popup-content h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.popup-content p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.popup-content button{
+    padding:14px 30px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#ff8ea1;
+    color:white;
+
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    padding:50px 8%;
+    text-align:center;
+}
+
+footer h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#777;
+}
+
+.footer-icons{
+    margin:30px 0;
+}
+
+.footer-icons i{
+    margin:0 10px;
+    cursor:pointer;
+}
+
+footer small{
+    color:#999;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+    .offers-hero,
+    .countdown-section,
+    .special-banner{
+        flex-direction:column;
+    }
+
+    .offers-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero-content h1{
+        font-size:52px;
+        line-height:65px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .offers-container{
+        grid-template-columns:1fr;
+    }
+
+    .newsletter-box{
+        flex-direction:column;
+    }
+
+    .countdown-timer{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1,
+    .countdown-content h2,
+    .banner-content h2,
+    .newsletter h2,
+    .section-title h2{
+        font-size:38px;
+        line-height:50px;
+    }
+
+    .popup-content{
+        width:90%;
+    }
+
+}

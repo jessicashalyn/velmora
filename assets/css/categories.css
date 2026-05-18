@@ -1,0 +1,441 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#fff5f8;
+  color:#333333;
+  min-height:100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+  background:#ffdce6;
+
+  padding:18px 8%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+
+  box-shadow:0 5px 20px rgba(0,0,0,0.03);
+
+}
+
+.logo{
+
+  font-size:34px;
+  font-weight:800;
+  color:#ff6f91;
+
+  letter-spacing:1px;
+
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav-links{
+
+  list-style:none;
+
+  display:flex;
+  gap:25px;
+
+  flex-wrap:wrap;
+
+}
+
+.nav-links a{
+
+  text-decoration:none;
+
+  color:#333333;
+
+  font-weight:600;
+
+  transition:0.3s;
+
+  position:relative;
+
+}
+
+/* UNDERLINE EFFECT */
+
+.nav-links a::after{
+
+  content:"";
+
+  position:absolute;
+
+  left:0;
+  bottom:-5px;
+
+  width:0%;
+  height:2px;
+
+  background:#ff6f91;
+
+  transition:0.3s;
+
+}
+
+.nav-links a:hover::after{
+
+  width:100%;
+
+}
+
+.nav-links a:hover{
+
+  color:#ff4f78;
+
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+#searchBar{
+
+  padding:12px 15px;
+
+  border:1px solid #ffd0dc;
+
+  border-radius:10px;
+
+  outline:none;
+
+  width:260px;
+
+  font-size:15px;
+
+  transition:0.3s;
+
+}
+
+#searchBar:focus{
+
+  border-color:#ff6f91;
+
+  box-shadow:0 0 10px rgba(255,111,145,0.2);
+
+}
+
+/* =========================
+   FILTERS
+========================= */
+
+.filters{
+
+  background:#fff0f5;
+
+  padding:25px;
+
+  text-align:center;
+
+  margin:30px auto;
+
+  width:90%;
+
+  border-radius:20px;
+
+  box-shadow:0 5px 25px rgba(0,0,0,0.04);
+
+}
+
+.filters select{
+
+  padding:12px 18px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#ff6f91;
+
+  color:white;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  font-size:15px;
+
+  transition:0.3s;
+
+}
+
+.filters select:hover{
+
+  background:#ff4f78;
+
+}
+
+/* =========================
+   PRODUCTS GRID
+========================= */
+
+.products{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fill,minmax(250px,1fr));
+
+  gap:30px;
+
+  padding:20px 8% 50px;
+
+}
+
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.product-card{
+
+  background:white;
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  text-align:center;
+
+  transition:0.3s;
+
+  box-shadow:0 5px 30px rgba(0,0,0,0.05);
+
+}
+
+.product-card:hover{
+
+  transform:translateY(-8px);
+
+  box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+}
+
+/* =========================
+   PRODUCT IMAGE
+========================= */
+
+.product-card img{
+
+  width:100%;
+  height:220px;
+
+  object-fit:cover;
+
+  transition:0.4s;
+
+}
+
+.product-card:hover img{
+
+  transform:scale(1.05);
+
+}
+
+/* =========================
+   PRODUCT CONTENT
+========================= */
+
+.product-card h3{
+
+  font-size:22px;
+
+  margin:18px 0 10px;
+
+  color:#333333;
+
+}
+
+.product-card p{
+
+  color:#666666;
+
+  margin-bottom:18px;
+
+  font-size:15px;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons{
+
+  padding:0 15px 20px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:12px;
+
+}
+
+/* COMMON BUTTON */
+
+.btn{
+
+  padding:12px;
+
+  border-radius:10px;
+
+  text-decoration:none;
+
+  font-weight:600;
+
+  color:white;
+
+  border:none;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  font-size:14px;
+
+}
+
+/* SHOP BUTTON */
+
+.shop-btn{
+
+  background:#ff6f91;
+
+}
+
+.shop-btn:hover{
+
+  background:#ff4f78;
+
+}
+
+/* CART BUTTON */
+
+.cart-btn{
+
+  background:#ff85a2;
+
+}
+
+.cart-btn:hover{
+
+  background:#ff4f78;
+
+}
+
+/* WISHLIST BUTTON */
+
+.wishlist-btn{
+
+  background:#ff9bb3;
+
+}
+
+.wishlist-btn:hover{
+
+  background:#ff4f78;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+
+  background:#ffdce6;
+
+  text-align:center;
+
+  padding:20px;
+
+  font-weight:500;
+
+  color:#555555;
+
+  margin-top:40px;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+  .header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+  }
+
+}
+
+@media(max-width:768px){
+
+  .products{
+
+    grid-template-columns:
+    repeat(auto-fill,minmax(200px,1fr));
+
+  }
+
+  #searchBar{
+
+    width:100%;
+
+  }
+
+}
+
+@media(max-width:500px){
+
+  .logo{
+
+    font-size:28px;
+
+  }
+
+  .nav-links{
+
+    justify-content:center;
+
+    gap:15px;
+
+  }
+
+  .product-card h3{
+
+    font-size:18px;
+
+  }
+
+}

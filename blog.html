@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Mart | Fashion Blog</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/blog.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP HEADER ================= -->
+
+    <header class="top-header">
+
+        <div class="social-icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+        </div>
+
+        <div class="shipping-text">
+            FREE SHIPPING THIS WEEK ORDER OVER - $55
+        </div>
+
+        <div class="language-section">
+            <span>USD $</span>
+            <span>ENGLISH</span>
+        </div>
+
+    </header>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            The Mart
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="categories.html">CATEGORIES</a></li>
+            <li><a href="mens.html">MEN'S</a></li>
+            <li><a href="womens.html">WOMEN'S</a></li>
+            <li><a href="perfume.html">PERFUME</a></li>
+            <li><a href="jewellery.html">JEWELLERY</a></li>
+            <li><a href="blog.html" class="active">BLOG</a></li>
+            <li><a href="hotoffers.html">HOT OFFERS</a></li>
+            <li><a href="login.html">LOGIN</a></li>
+            <li><a href="cart.html">CART</a></li>
+            <li><a href="wishlist.html">WISHLIST</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="aboutus.html">ABOUT US</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="blog-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                THE MART STORIES
+            </span>
+
+            <h1>
+                Fashion Inspiration
+                For Modern Living
+            </h1>
+
+            <p>
+                Explore premium fashion stories, styling ideas,
+                seasonal trends, beauty inspiration, and lifestyle
+                collections curated specially for modern fashion lovers.
+            </p>
+
+            <button id="exploreBtn">
+                Explore Articles
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img id="heroImage" src="" alt="Fashion Blog">
+
+        </div>
+
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <input type="text"
+                id="searchInput"
+                placeholder="Search fashion articles...">
+
+            <button id="searchBtn">
+                <i class="fas fa-search"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURED BLOG ================= -->
+
+    <section class="featured-blog">
+
+        <div class="featured-image">
+
+            <img id="featuredImage" src="" alt="Featured Blog">
+
+        </div>
+
+        <div class="featured-content">
+
+            <span>
+                FEATURED ARTICLE
+            </span>
+
+            <h2>
+                How Fashion Defines
+                Confidence In 2026
+            </h2>
+
+            <p>
+                Fashion today is not just about appearance —
+                it’s about self-expression, personality, comfort,
+                and confidence. Discover how modern fashion trends
+                are shaping the next generation lifestyle.
+            </p>
+
+            <button>
+                Read Full Story
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= BLOG GRID ================= -->
+
+    <section class="blog-section">
+
+        <div class="section-title">
+
+            <span>
+                LATEST ARTICLES
+            </span>
+
+            <h2>
+                Trending Fashion Stories
+            </h2>
+
+        </div>
+
+        <div class="blog-container" id="blogContainer">
+
+            <!-- Dynamic Blog Cards -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <h2>
+            Subscribe For Style Updates
+        </h2>
+
+        <p>
+            Get fashion inspiration, exclusive articles,
+            and seasonal trends directly to your inbox.
+        </p>
+
+        <div class="newsletter-box">
+
+            <input type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email">
+
+            <button id="subscribeBtn">
+                Subscribe
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= POPUP ================= -->
+
+    <div class="popup" id="popup">
+
+        <div class="popup-content">
+
+            <i class="fas fa-circle-check"></i>
+
+            <h3 id="popupTitle">
+                Success
+            </h3>
+
+            <p id="popupMessage">
+                Operation completed.
+            </p>
+
+            <button id="closePopup">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>The Mart</h2>
+
+        <p>
+            Premium Fashion Experience For Modern Lifestyle.
+        </p>
+
+        <div class="footer-icons">
+
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-linkedin-in"></i>
+
+        </div>
+
+        <small>
+            © 2026 The Mart. All Rights Reserved.
+        </small>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="assets/js/blog.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Mart | Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/login.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP HEADER ================= -->
+
+    <header class="top-header">
+
+        <div class="social-icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+        </div>
+
+        <div class="shipping-text">
+            FREE SHIPPING THIS WEEK ORDER OVER - $55
+        </div>
+
+        <div class="language-section">
+            <span>USD $</span>
+            <span>ENGLISH</span>
+        </div>
+
+    </header>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            The Mart
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="categories.html">CATEGORIES</a></li>
+            <li><a href="mens.html">MEN'S</a></li>
+            <li><a href="womens.html">WOMEN'S</a></li>
+            <li><a href="perfume.html">PERFUME</a></li>
+            <li><a href="jewellery.html">JEWELLERY</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="hotoffers.html">HOT OFFERS</a></li>
+            <li><a href="login.html" class="active">LOGIN</a></li>
+            <li><a href="cart.html">CART</a></li>
+            <li><a href="wishlist.html">WISHLIST</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="aboutus.html">ABOUT US</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- ================= LOGIN SECTION ================= -->
+
+    <section class="login-section">
+
+        <div class="login-image">
+
+            <img id="loginImage" src="" alt="Fashion Login">
+
+        </div>
+
+        <div class="login-container">
+
+            <div class="form-toggle">
+
+                <button class="toggle-btn active" id="loginToggle">
+                    Login
+                </button>
+
+                <button class="toggle-btn" id="signupToggle">
+                    Sign Up
+                </button>
+
+            </div>
+
+            <!-- ================= LOGIN FORM ================= -->
+
+            <form id="loginForm" class="form active-form">
+
+                <span class="form-tag">
+                    WELCOME BACK
+                </span>
+
+                <h2>
+                    Login To Your Account
+                </h2>
+
+                <div class="input-box">
+                    <i class="fas fa-envelope"></i>
+
+                    <input type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email">
+                </div>
+
+                <div class="input-box">
+                    <i class="fas fa-lock"></i>
+
+                    <input type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password">
+                </div>
+
+                <div class="remember-box">
+
+                    <label>
+                        <input type="checkbox">
+                        Remember Me
+                    </label>
+
+                    <a href="#">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+                <button type="submit" class="main-btn">
+                    Login Now
+                </button>
+
+                <p class="bottom-text">
+                    New customer?
+                    <span id="switchToSignup">
+                        Create an account
+                    </span>
+                </p>
+
+            </form>
+
+            <!-- ================= SIGNUP FORM ================= -->
+
+            <form id="signupForm" class="form">
+
+                <span class="form-tag">
+                    JOIN THE MART
+                </span>
+
+                <h2>
+                    Create New Account
+                </h2>
+
+                <div class="input-box">
+                    <i class="fas fa-user"></i>
+
+                    <input type="text"
+                        id="signupName"
+                        placeholder="Enter your full name">
+                </div>
+
+                <div class="input-box">
+                    <i class="fas fa-envelope"></i>
+
+                    <input type="email"
+                        id="signupEmail"
+                        placeholder="Enter your email">
+                </div>
+
+                <div class="input-box">
+                    <i class="fas fa-lock"></i>
+
+                    <input type="password"
+                        id="signupPassword"
+                        placeholder="Create password">
+                </div>
+
+                <div class="input-box">
+                    <i class="fas fa-lock"></i>
+
+                    <input type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm password">
+                </div>
+
+                <button type="submit" class="main-btn">
+                    Create Account
+                </button>
+
+                <p class="bottom-text">
+                    Already have an account?
+                    <span id="switchToLogin">
+                        Login now
+                    </span>
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SUCCESS MESSAGE ================= -->
+
+    <div class="popup" id="popup">
+
+        <div class="popup-content">
+
+            <i class="fas fa-circle-check"></i>
+
+            <h3 id="popupTitle">
+                Success
+            </h3>
+
+            <p id="popupMessage">
+                Operation completed successfully.
+            </p>
+
+            <button id="closePopup">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="assets/js/login.js"></script>
+
+</body>
+
+</html>
